@@ -28,4 +28,4 @@ License, docs and installation instructions
 
 [Changelog](doc/CHANGELOG.md)
 
-
+**Official status:** Officially Approved for Exponential 6.
