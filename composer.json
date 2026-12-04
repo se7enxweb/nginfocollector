@@ -1,6 +1,6 @@
 {
-    "name": "netgen/nginfocollector",
-    "description": "nginfocollector is an eZ Publish legacy extension that integrates GDPR features into eZ Publish legacy collected information",
+    "name": "se7enxweb/nginfocollector",
+    "description": "Adds GDPR features to information collected by Exponential forms.",
     "type": "exponential-extension",
     "license": "GPL-2.0-only",
     "authors": [

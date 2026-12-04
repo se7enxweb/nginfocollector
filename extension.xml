@@ -2,7 +2,7 @@
 <software>
     <metadata>
         <name>nginfocollector</name>
-        <version>1.0.1</version>
+        <version>1.0.2</version>
         <status>approved</status>
         <copyright>Copyright (C) 2018 Netgen d.o.o. All rights reserved.</copyright>
         <license>GPL v2.0</license>

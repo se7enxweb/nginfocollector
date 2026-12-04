@@ -11,7 +11,7 @@ class nginfocollectorInfo
     public static function info()
     {
         return array( 'Name' => "nginfocollector",
-                      'Version' => "1.0.1",
+                      'Version' => "1.0.2",
                       'Official status' => "Approved",
                       'Copyright' => "Copyright (C) netgen; Copyright (C) 2026 7x",
                       'License' => "see the LICENSE file",
